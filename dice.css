@@ -1,0 +1,22 @@
+#container{
+    font-family: Arial, sans-serif;
+    text-align: center  ;
+    font-size: 2rem;
+    font-weight: bold;
+}
+button{
+    font-size: 1.5rem;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(59, 161, 230);
+}
+input{
+    font-size: 1.5rem;
+   width: 100px;
+    text-align: center;
+    font-weight: bold;
+}
